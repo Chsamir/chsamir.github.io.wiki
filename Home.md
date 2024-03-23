@@ -1,6 +1,6 @@
 Welcome to the chsamir.github.io wiki!!
 
-The main objectives is to share and : 
+The main material that will be covered, as notebooks, I hope : 
 *  Foundations of Machine Learning 
 *  Optimization of Cost Functions for Learning 
 *  Data and Visualisation 
